@@ -1,0 +1,1 @@
+The megasmar is the holy order of mantiskind. They put an end to the old area when they destroyed the three main gods of the frogoids, creating the pool of morbid blood in the center of G'ahal that summoned The Great M'gahanü.
